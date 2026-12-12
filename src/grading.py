@@ -198,7 +198,7 @@ fig,pdf_axis=plot.subplots()
 id_axis=pdf_axis.twinx()
 ###
 # text
-plot.title('NE585 Fall 2024')
+plot.title('NE585 Fall 2026')
 pdf_axis.set_xlabel('z score')
 pdf_axis.set_ylabel('PDF')
 id_axis.set_ylabel('ID')
@@ -222,12 +222,12 @@ pdf_axis.plot(sorted_z_score[:,2],sorted_z_score[:,3])
 pdf_axis.plot(sorted_theoretical_z_score[:,1],sorted_theoretical_z_score[:,2],color='red')
 ###
 id_axis.plot(sorted_z_score[:,2],sorted_z_score[:,0],linestyle="",marker="o",color='black')
-plot.show()
 ###
 # save
-# this is not currently working for some reason
 ###
 plot.savefig('grading',dpi=current_dpi)
+#plot.tight_layout()
+plot.show()
 #
 ####### write file
 #numpy.savetxt('z_score.out',sorted_z_score)
